@@ -1,6 +1,6 @@
 C IMPLEMENTATION RESULTS
 Code-Based Ramp Secret Sharing (Schemes I, II, III, IV)
-Platform: WSL, gcc -O2 (results from the authors' machine)
+Platform: WSL, gcc -O2 
 
 =====================================================================
 1. CORRECTNESS TESTS  (./ramp_sss)
