@@ -28,12 +28,4 @@ make            # or: gcc -O2 -Wall -o ramp_sss ramp_sss.c -lm
 
 Expected last line of `./ramp_sss`: `ALL TESTS PASSED`. Secrets and helper vectors are random, so intermediate values differ between runs.
 
-## Notes
-
-* This is a research prototype. It uses `rand()` and a small fixed prime field and is not hardened (no constant-time arithmetic, no secure randomness). Do not use it to protect real secrets.
-* Scheme IV has information rate k/(n-1) with k <= C(t,2); this exceeds 1 only when C(t,2) > n-1.
-
-
-
-
 ```
